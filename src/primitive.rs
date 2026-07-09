@@ -881,7 +881,7 @@ impl<I, O, E> Clone for Todo<I, O, E> {
 /// assert_eq!(int.parse("12").into_result(), Ok("12"));
 /// // Binary numbers are parsed
 /// assert_eq!(int.parse("0b00101").into_result(), Ok("00101"));
-/// // Parsing hexidecimal numbers results in a panic because the parser is unimplemented
+/// // Parsing hexadecimal numbers results in a panic because the parser is unimplemented
 /// int.parse("0xd4");
 /// ```
 #[track_caller]
@@ -1222,7 +1222,7 @@ pub struct Set<T> {
 ///
 /// Parsers are always tried in the provided order, which means that most specific parsers must be
 /// provided first or they might never match. In other words, if two parsers match the same item,
-/// the `set`'s input must containt this item twice for the `set` to be successful.
+/// the `set`'s input must contain this item twice for the `set` to be successful.
 ///
 /// Be careful! This combinator is O(n^2), which means that in the worst case you could slow down parsing with
 /// a lot of parser calls. The worst case happens when all items are present but in the reverse

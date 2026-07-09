@@ -753,7 +753,7 @@ where
         Self {
             span: self.span,
             reason: Box::new(new_reason),
-            context: self.context, // TOOD: Merge contexts
+            context: self.context, // TODO: Merge contexts
         }
     }
 }
@@ -798,7 +798,7 @@ where
             }
             RichReason::Custom(_) => {}
         }
-        // TOOD: Merge contexts
+        // TODO: Merge contexts
         self
     }
 

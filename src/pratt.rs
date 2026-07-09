@@ -603,7 +603,7 @@ where
                     inp.rewind(pre_op.clone());
 
                     if binding_power == min_power {
-                        // TODO: Add error "Ambigious operator order"
+                        // TODO: Add error "Ambiguous operator order"
                         OperatorResult::Err(lhs)
                     } else {
                         OperatorResult::NoMatch(lhs)

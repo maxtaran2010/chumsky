@@ -78,7 +78,7 @@ impl<C: Cached> Cache<C> {
     /// different contexts.
     pub fn get<'src>(&self) -> &C::Parser<'src> {
         // SAFETY: This is safe because the API of `Cache` requires that the parser we store is bound by an arbitrary
-        // lifetime variable (see `Cached::make_parser`). Therefore, the implementor of `Cached` has no way to
+        // lifetime variable (see `Cached::make_parser`). Therefore, the implementer of `Cached` has no way to
         // 'discover' the lifetime and so, because lifetimes are entirely removed during monomorphisation, the parser
         // must be valid for arbitrary lifetimes.
         unsafe { &*(&self.parser as *const C::Parser<'_>).cast() }
